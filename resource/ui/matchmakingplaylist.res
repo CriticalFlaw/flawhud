@@ -36,7 +36,7 @@
 	{
 		"ControlName"			"CPlayListEntry"
 		"fieldName"				"CasualEntry"
-		"xpos"					"r150"
+		"xpos"					"c142"
 		"ypos"					"25"
 		"tall"					"34"
 		"wide"					"135"
