@@ -57,15 +57,92 @@
 		"ypos"			"0"
 		"wide"			"f0"
 		"tall"			"480"
-		"zpos"			"-1"
+		"zpos"			"-99"
 		"bgcolor_override"	"HudBlack"
+	}
+
+	"Shopkeeper"
+	{
+		"ControlName"	"CTFImagePanel"
+		"fieldName"		"Shopkeeper"
+		"xpos"			"c165"
+		"ypos"			"190"
+		"zpos"			"10"
+		"wide"			"180"
+		"tall"			"200"
+		"visible"		"1"
+		"enabled"		"1"
+		"scaleImage"	"1"	
+		"image"			"replay/thumbnails/shopkeeper/shopkeeper"
+		"mouseinputenabled" "0"
+		"keyboardinputenabled" "0"
+	}
+		
+	"TipBubblePanelBG"
+	{
+		"ControlName"		"ScalableImagePanel"
+		"fieldName"		"TipBubblePanelBG"
+		"xpos"			"c165"
+		"ypos"			"98"
+		"zpos"			"9"
+		"wide"			"180"
+		"tall"			"85"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../vgui/callout_bubble"
+
+		"src_corner_height"	"23"	// pixels inside the image
+		"src_corner_width"	"23"
+			
+		"draw_corner_width"	"8"		// screen size of the corners ( and sides ), proportional
+		"draw_corner_height" "8"
+		"mouseinputenabled" "0"
+		"keyboardinputenabled" "0"	
+	}
+		
+	"BubbleTail"
+	{
+		"ControlName"	"CTFImagePanel"
+		"fieldName"		"BubbleTail"
+		"xpos"			"c250"
+		"ypos"			"183"
+		"zpos"			"11"
+		"wide"			"20"
+		"tall"			"30"
+		"visible"		"1"
+		"enabled"		"1"
+		"scaleImage"	"1"	
+		"image"			"replay/thumbnails/shopkeeper/bubble_tail"
+		"mouseinputenabled" "0"
+		"keyboardinputenabled" "0"
+	}
+
+	"TipPanelBG"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"		"TipPanelBG"
+		"xpos"			"c155"
+		"ypos"			"90"
+		"zpos"			"-3"
+		"wide"			"200"
+		"tall"			"310"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"fillcolor"		"HudBlack"
+		"mouseinputenabled" "0"
+		"keyboardinputenabled" "0"
+
 	}
 
 	"SelectWeaponPanel"
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"SelectWeaponPanel"
-		"xpos"			"c-250"
+		"xpos"			"c-350"
 		"ypos"			"85"
 		"wide"			"500"
 		"tall"			"350"
@@ -438,7 +515,53 @@
 
 	"TipPanel"
 	{
-		"visible"		"0"
-		"enabled"		"0"
+		"ControlName"	"EditablePanel"
+		"fieldName"		"TipPanel"
+		"xpos"			"0"
+		"ypos"			"0"
+		"zpos"			"10"
+		"wide"			"f0"
+		"tall"			"f0"
+		"autoResize"	"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"bgcolor_override"	"63 59 55 0"
+		"mouseinputenabled" "0"
+		"keyboardinputenabled" "0"
+		
+		"TipPanelBG"
+		{
+			"visible"		"0"
+			"enabled"		"0"	
+		}
+		
+		"TipText"
+		{
+			"ControlName"	"CExLabel"
+			"fieldName"		"TipText"
+			"font"			"HudFontSmallest"
+			"labelText"		"%tiptext%"
+			"textAlignment" 	"west"
+			"xpos"			"c175"
+			"ypos"			"105"
+			"zpos"			"200"
+			"wide"			"160"
+			"tall"			"65"
+			"autoResize"	"0"
+			"pinCorner"		"0"
+			"visible"		"1"
+			"enabled"		"1"
+			"wrap"			"1"
+			"fgcolor"		"black"
+			"mouseinputenabled" "0"
+			"keyboardinputenabled" "0"
+		}
+		
+		"NextTipButton"
+		{
+			"visible"		"0"
+			"enabled"		"0"
+		}
 	}
 }
