@@ -183,6 +183,7 @@
 		"wide"				"f0"
 		"tall"				"480"
 		"visible"			"0"
+		"IgnoreScheme"		"1"
 	}
 
 	"WaveLossPanel"
