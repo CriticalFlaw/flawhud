@@ -116,9 +116,9 @@
 					"command"							"engine hud_reloadscheme"
 					"paintBackground"					"0"
 
-					"DefaultFGColor_Override"			"112 176 74 255"
-					"ArmedFGColor_Override"				"62 126 24 255"
-					"DepressedFGColor_Override"			"62 126 24 255"
+					"DefaultFGColor_Override"			"LightRed"
+					"ArmedFGColor_Override"				"LighterRed"
+					"DepressedFGColor_Override"			"LighterRed"
 
 					"pin_to_sibling"					"Separator_1"
 					"pin_corner_to_sibling"				"PIN_TOPLEFT"

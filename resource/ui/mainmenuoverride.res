@@ -2,6 +2,7 @@
 #base "../links.res"
 #base "customizations/#customization_menu/hud_customization.res"
 #base "vguipreload.res"
+#base "../../../../cfg/flawhud/hud_friends_list.txt"
 
 "resource/ui/mainmenuoverride.res"
 {
@@ -1171,7 +1172,6 @@
 		"zpos"				"5"
 		"wide"				"260"
 		"tall"				"140"
-		"visible"			"1"
 		"border"			"NoBorder"
 		"bgcolor_override"	"Transparent"
 		"PaintBackgroundType"	"2"
@@ -2097,7 +2097,6 @@
 		"zpos"					"-1"
 		"wide"					"260"
 		"tall"					"145"
-		"visible"				"1"
 		"bgcolor_override"		"TransparentBlack"
 		"PaintBackgroundType"	"2"
 
