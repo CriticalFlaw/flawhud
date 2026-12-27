@@ -1383,7 +1383,6 @@
 		"alpha"					"100"
 	}
 
-	"HUDAutoAim"		{ }
 	"HudHDRDemo"		{ }
 	"HudTrainingMsg"	{ }
 	"TrainingComplete"	{ }
