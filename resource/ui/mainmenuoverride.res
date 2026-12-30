@@ -1291,7 +1291,7 @@
 		"ControlName"		"CExImageButton"
 		"fieldName"			"VersionLabel"
 		"font"				"FontRegular12"
-		"labelText"			"FlawHUD v2026.0110"
+		"labelText"			"FlawHUD v2026.1230"
 		"labelText_minmode"	"#FH_streamer_mode_active"
 		"xpos"				"f0"
 		"ypos"				"r13"
